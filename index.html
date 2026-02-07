@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anu 💗</title>
+
+  <!-- =====================
+       Embedded CSS
+       ===================== -->
+  <style>
+    /* --------- Base Reset --------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #fff0f5, #f8e8ff);
+      color: #4a2c3b;
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 3.5rem 1.5rem;
+      max-width: 520px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-top: 1rem;
+      opacity: 0.95;
+    }
+
+    /* --------- Floating Hearts Background --------- */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      width: 14px;
+      height: 14px;
+      background: rgba(255, 182, 193, 0.7);
+      transform: rotate(45deg);
+      animation: floatUp 10s linear infinite;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      background: inherit;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      left: -7px;
+    }
+
+    .heart::after {
+      top: -7px;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(45deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+    /* --------- Hero Section --------- */
+    .hero {
+      text-align: center;
+      padding-top: 5rem;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero span {
+      color: #d45a8c;
+    }
+
+    /* --------- Story Sections --------- */
+    .story {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .story:nth-child(2) { animation-delay: 0.3s; }
+    .story:nth-child(3) { animation-delay: 0.6s; }
+    .story:nth-child(4) { animation-delay: 0.9s; }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* --------- Proposal Section --------- */
+    .proposal {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .proposal h2 {
+      font-size: 1.7rem;
+      margin-bottom: 2rem;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      padding: 0.8rem 1.6rem;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .yes {
+      background: linear-gradient(135deg, #ff7eb3, #ffb6c1);
+      color: white;
+      box-shadow: 0 6px 20px rgba(255, 126, 179, 0.35);
+    }
+
+    .think {
+      background: #f3d9ea;
+      color: #5a2b3c;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    /* --------- Result Message --------- */
+    .result {
+      margin-top: 2.5rem;
+      font-size: 1.1rem;
+      color: #7a2f4f;
+      display: none;
+    }
+
+    /* --------- Music Button --------- */
+    .music {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: #fff;
+      border-radius: 50%;
+      width: 46px;
+      height: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      cursor: pointer;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>
+      Anu,<br />
+      I’ve loved you quietly<br />
+      <span>for 7 years…</span>
+    </h1>
+    <p>
+      This page is my courage — soft, honest, and finally spoken.
+    </p>
+  </section>
+
+  <!-- Story -->
+  <section>
+    <div class="story">
+      <p>
+        For seven years, I carried a feeling I never rushed.
+        I watched you smile, grow, change —
+        and I loved you silently, without asking for anything.
+      </p>
+    </div>
+
+    <div class="story">
+      <p>
+        There were days I wanted to tell you.
+        And days I chose to wait —
+        not out of fear, but respect.
+      </p>
+    </div>
+
+    <div class="story">
+      <p>
+        Loving you never felt heavy.
+        It felt calm.
+        Like hope that stayed, even when unspoken.
+      </p>
+    </div>
+
+    <div class="story">
+      <p>
+        Today, I’m not asking for perfection.
+        I’m just choosing honesty —
+        because some feelings deserve to be known.
+      </p>
+    </div>
+  </section>
+
+  <!-- Proposal -->
+  <section class="proposal">
+    <h2>Anu, will you be my girlfriend?</h2>
+
+    <div class="buttons">
+      <button class="yes" id="yesBtn">💖 Yes</button>
+      <button class="think" id="thinkBtn">🙈 Let me think</button>
+    </div>
+
+    <div class="result" id="result"></div>
+  </section>
+
+  <!-- Optional Music -->
+  <audio id="music" loop>
+    <!-- Replace src with a soft instrumental if you want -->
+    <!-- <source src="music.mp3" type="audio/mpeg"> -->
+  </audio>
+
+  <div class="music" id="musicBtn">🎵</div>
+
+  <!-- =====================
+       Embedded JavaScript
+       ===================== -->
+  <script>
+    /* --------- Floating Hearts Generator --------- */
+    const heartsContainer = document.getElementById('hearts');
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 8 + Math.random() * 5 + 's';
+      heart.style.opacity = Math.random();
+      heartsContainer.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 12000);
+    }
+
+    setInterval(createHeart, 500);
+
+    /* --------- Buttons Logic --------- */
+    const yesBtn = document.getElementById('yesBtn');
+    const thinkBtn = document.getElementById('thinkBtn');
+    const result = document.getElementById('result');
+
+    yesBtn.addEventListener('click', () => {
+      result.style.display = 'block';
+      result.innerText = "You just made my 7 years worth everything. 💗";
+      burstHearts();
+    });
+
+    thinkBtn.addEventListener('click', () => {
+      const x = Math.random() * 120 - 60;
+      const y = Math.random() * 80 - 40;
+      thinkBtn.style.transform = `translate(${x}px, ${y}px)`;
+      thinkBtn.innerText = "🙈 okay… still thinking";
+    });
+
+    /* --------- Heart Burst --------- */
+    function burstHearts() {
+      for (let i = 0; i < 20; i++) {
+        setTimeout(createHeart, i * 100);
+      }
+    }
+
+    /* --------- Music Toggle --------- */
+    const music = document.getElementById('music');
+    const musicBtn = document.getElementById('musicBtn');
+    let playing = false;
+
+    musicBtn.addEventListener('click', () => {
+      if (!playing) {
+        music.play();
+        musicBtn.innerText = '🔈';
+      } else {
+        music.pause();
+        musicBtn.innerText = '🎵';
+      }
+      playing = !playing;
+    });
+  </script>
+
+</body>
+</html>
